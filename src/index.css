@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  background-color: #141414;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin-left: 20px;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.card {
+  margin: 10px;
+  transition: transform 0.3s;
+}
+
+.card img {
+  border-radius: 10px;
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
